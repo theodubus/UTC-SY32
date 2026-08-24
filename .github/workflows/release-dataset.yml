@@ -1,0 +1,24 @@
+name: Publier le dataset en release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: dataset-upload
+
+      - name: Créer la release avec les archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create dataset-v1 dataset-imageface.zip dataset-images.zip \
+            --title "Jeux d'images des TD" \
+            --notes "Images utilisées par les TD : imageface (TD07/TD11) et images (TD07_bis/TD10). Lancez download_dataset.py à la racine du dépôt pour les récupérer et les placer automatiquement." \
+            --repo "${{ github.repository }}"

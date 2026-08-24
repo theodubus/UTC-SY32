@@ -1,24 +1,42 @@
 # UTC-SY32
-Ce dépôt contient les codes des TDs de l'UV SY32 de l'Université de Technologie de Compiègne.
 
-## 👨‍💻 - Langage utilisé
+Vision par ordinateur et apprentissage automatique — mes TD de l'UV **SY32** de l'UTC, en Python (NumPy, scikit-image, OpenCV, PyTorch). Chaque dossier contient son sujet en PDF.
 
-- Python
+## Récupérer les jeux d'images
 
-## 📝 - Licence
+Les images des TD d'apprentissage (43 000 fichiers) ne sont pas versionnées. Pour les récupérer et les placer automatiquement aux bons endroits :
 
-[MIT](LICENSE)
+```bash
+python3 download_dataset.py
+```
 
-## 📔 - Auteurs et contributeurs
+## Vision
 
--  **[theodubus](https://github.com/theodubus/)** - Tous les TD
+| | Au programme |
+|---|---|
+| **[TD01](TD01)** | Synthèse d'image et stéganographie couleur — NumPy et matplotlib |
+| **[TD02](TD02)** | Flot optique, détection par soustraction de fond |
+| **[TD05](TD05)** | Transformations géométriques et affines |
+| **[TD06](TD06)** | Calibrage caméra et correction des distorsions |
+| **[TD09](TD09)** | Mise en correspondance stéréo |
 
-## 📑 - Références
-- **Lien moodle vers le cours** : [UTC-SY32](https://moodle.utc.fr/course/view.php?id=1666)
+## Apprentissage
 
+| | Au programme |
+|---|---|
+| **[TD03](TD03)** | Premier classifieur : apprentissage automatique en 1D |
+| **[TD04](TD04)** | Généralisation du classifieur en plusieurs dimensions |
+| **[TD07](TD07)** | Classification de visages |
+| **[TD07_bis](TD07_bis)** | Reconnaissance d'images par sac de mots visuels |
+| **[TD08](TD08)** | Évaluation d'un détecteur |
 
-<div align="right" style="display: flex">
-    <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Ftheodubus%2FSY32&countColor=%231182c2" height="20"/>
-    <a href="https://github.com/theodubus" alt="https://github.com/theodubus"><img height="20" style="border-radius: 5px" src="https://img.shields.io/static/v1?style=for-the-badge&label=CREE%20PAR&message=theo d&color=1182c2"></a>
-    <a href="LICENSE" alt="license"><img style="border-radius: 5px" height="20" src="https://img.shields.io/static/v1?style=for-the-badge&label=LICENCE&message=MIT&color=1182c2"></a>
-</div>
+## Apprentissage profond
+
+| | Au programme |
+|---|---|
+| **[TD10](TD10)** | Inférence avec des réseaux pré-entraînés (ResNet, EfficientNet) |
+| **[TD11](TD11)** | Conception et entraînement de CNN pour la classification binaire |
+
+## Licence
+
+[MIT](LICENSE) — [theodubus](https://github.com/theodubus/)

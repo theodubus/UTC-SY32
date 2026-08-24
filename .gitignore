@@ -1,2 +1,9 @@
 Projet/
 *__pycache__/
+
+# Jeux d'images des TD, non versionnes (voir download_dataset.py)
+TD07/imageface/
+TD11/imageface/
+TD07_bis/images/
+TD10/images/
+dataset-*.zip
